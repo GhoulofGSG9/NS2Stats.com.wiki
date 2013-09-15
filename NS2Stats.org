@@ -1,0 +1,60 @@
+** Overview
+This plugin logs mostly all action during the game and creates a log to store the log as informative stats at [[http://dev.ns2stats.com/][NS2Stats.com]].
+
+It also can use this stats to award the best players at the end of a round or create elos for players based on their stats.
+
+*All players* are given access to *sh_showplayerstats and sh_showserverstats* automatically. Player with given rights also can use *sh_addtag, sh_verify*.
+
+
+** Default Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+{
+    "Statusreport": true,
+    "ServerKey": "",
+    "ShowNumAwards": 4,
+    "Competitive": false,
+    "LogChat": true,
+    "Awards": true,
+    "Tags": [  ],
+    "WebsiteUrl": "http://dev.ns2stats.com",
+    "SendTime": 5,
+    "AwardMsgTime": 20,
+    "WebsiteApiUrl": "http://dev.ns2stats.com/api",
+    "Statsonline": true,
+    "WebsiteStatusUrl": "http://dev.ns2stats.com/api/sendstatus",
+    "IngameBrowser": true,
+    "WebsiteDataUrl": "http://dev.ns2stats.com/api/sendlog",
+    "SendMapData": false
+  }
+#+END_EXAMPLE
+
+The file should be called "Ns2Stats.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+** Config Options
+|Option|Description|
+|------+-----------|
+|Statsonline|If true, then the log will be send to the given url.|
+|WebsiteUrl|Url of the NS2Stat server change this if you want to use your own server.|
+|WebsiteApiUrl|Url of web api.|
+|WebsiteDataUrl|Url where the log is send to.|
+|WebsiteStatusUrl|Url where the status is send to.|
+|LogChat|If true, the chat will also be added to the log and can be seen with the stats.|
+|SendMapData|Only set this true if the minimap is not shown in round log. Will send needed info to ns2stats Servers with mapload.|
+|Awards|If true, then awards will be shown at the end of the round|
+|ShowNumAwards|Determs how many awards should be shown (at the moment max is 9).|
+|AwardMsgTime|How long in secounds should awards be shown.|
+|ServerKey|ID of server from NS2Stats.com , you can use your old key if you e.g. switch your hoster.|
+|SendTime|How often in minutes should the log be send to ns2stats, keep in mind that it will be send to ns2stats anyway at roundend if Statsonline is true.|
+|Tags|Tags which will be added to the stats for easier finding. Add Tags in this way: [ "tag1" , "tag2", ...] . You can also use the *sh_addtag* command ingame.|
+|Statusreport|If true the server will send a little status report to the *WebsiteStatusUrl*. It is used to determ which server are currently online|
+
+** Commands
+|Command|Chat Command|Arguments|Description|
+|-------+------------+---------+-----------|
+|sh_showserverstats|!showserverstats|N/A|Opens the server stats.|
+|sh_showplayerstats|!showplayerstats or !showstats|N/A|Opens the player stats.|
+|sh_verify|!verify|N/A |Sets user as serveradmin at website|
+|sh_addtag|!addtag|<tag>|Adds give tag to stats.|
