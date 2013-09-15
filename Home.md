@@ -4,7 +4,7 @@ NS2Stats.com is a modular stats mod for Natural Selection 2.
 
 Shine can be found [here] (https://github.com/Person8880/Shine)
 
-The Steam Workshop mod ID for NS2Stats is: ****
+The Steam Workshop mod ID for NS2Stats is: **aa8da06**
 
 If you are running NS2Stats there is no reason for Shine to conflict. Please let me know of any issues that arise with Shine and NS2Stats.
 
