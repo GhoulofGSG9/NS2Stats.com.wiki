@@ -1,0 +1,1 @@
+Welcome to the NS2Stats.com wiki!
