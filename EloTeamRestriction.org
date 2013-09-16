@@ -8,9 +8,9 @@ Restriction Checks are done when a player joins a team. If Check fails the playe
 
 So currently there are 3 different Restriction Modes:
 
-*Mode 0: Check if players NS2Stats.com ELO fits to the set Min-/MaxElo (default)
-*Mode 1: Check if players total K/D at NS2Stats.com fits to Min-/MaxK/D 
-*Mode 2: Mode 0 + Mode 1
+***** Mode 0: Check if players NS2Stats.com ELO fits to the set Min-/MaxElo (default)
+***** Mode 1: Check if players total K/D at NS2Stats.com fits to Min-/MaxK/D 
+***** Mode 2: Mode 0 + Mode 1
 
 ** Default Config
 The default config looks something like this:
