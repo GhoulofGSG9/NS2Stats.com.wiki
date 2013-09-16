@@ -55,7 +55,7 @@ The %s playeholders will be replayed by given plugin message values.
 |showinform|If true,InformMessage is shown after player has connected| |
 |InformMessage|Message which is shown when player connects| |
 |KickMessage|Message which is shown before a player is kicked| Timeleft until kick |
-|BlockMessage|Message which is shown if a player fails the restriction check| Mode 0: PlayerElo,MinElo,MaxELO |
-|BlockMessage|Message which is shown if a player fails the restriction check| Mode 1: PlayerK/D, MinK/D,MaxK/D |
-|BlockMessage|Message which is shown if a player fails the restriction check| Mode 2: PlayerElo,PlayerK/D,MinElo,MaxELO, MinK/D,MaxK/D |
+|BlockMessage|Message which is shown if a player fails the restriction check with Mode 0| PlayerElo,MinElo,MaxELO |
+|BlockMessage|Message which is shown if a player fails the restriction check with Mode 1| PlayerK/D, MinK/D,MaxK/D |
+|BlockMessage|Message which is shown if a player fails the restriction check with Mode 2| PlayerElo,PlayerK/D,MinElo,MaxELO, MinK/D,MaxK/D |
 
