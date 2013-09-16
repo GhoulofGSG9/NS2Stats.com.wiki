@@ -39,5 +39,4 @@ All Settings are stored in the config/shine/plugins folder beside all other shon
 ## Plugin information
 These are all the plugins that are shipped with NS2Stats.
 * [NS2Stats] (https://github.com/BrightPaul/Shine/wiki/NS2Stats)
-* [Elo Team Restriction] () Link will be there soon
-
+* [Elo Team Restriction] (https://github.com/BrightPaul/NS2Stats.com/wiki/EloTeamRestriction) 
