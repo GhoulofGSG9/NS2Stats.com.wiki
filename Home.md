@@ -24,10 +24,9 @@ The latest changes to the mod will be listed on the workshop's change notes page
 ##Installation:
 1. Download the mod from the workshop
 2. Add the mod Id to your MapCycle.json under mods:[]
-3. Check that the NS2Stats Id is before the Shine mod ID
-4. Change the map or restart your server
-5. Set up your configs
-6. Run sh_verify to set yourself as admin at NS2Stats.com
+3. Change the map or restart your server
+4. Set up your configs
+5. Run sh_verify to set yourself as admin at NS2Stats.com
 
 ## Setting up
 All Settings are stored in the config/shine/plugins folder beside all other shine plugins
