@@ -30,7 +30,7 @@ The latest changes to the mod will be listed on the workshop's change notes page
 6. Run sh_verify to set yourself as admin at NS2Stats.com
 
 ## Setting up
-All Settings are stored in the config/shine/plugins folder beside all other shone plugins
+All Settings are stored in the config/shine/plugins folder beside all other shine plugins
 * [Plugin configs] (https://github.com/Person8880/Shine/wiki/Plugin-configs)
 
 ## General information
