@@ -37,7 +37,7 @@ The file should be called "Ns2Stats.json" and should be placed in the directory 
 |Awards|If true, then awards will be shown at the end of the round|
 |ShowNumAwards|Determs how many awards should be shown (at the moment max is 9).|
 |AwardMsgTime|How long in secounds should awards be shown.|
-|ServerKey|ID of server from NS2Stats.com , you can use your old key if you e.g. switch your hoster. Serverkeys can be easily found here http://ns2stats.com/server/admin after login|
+|ServerKey|ID of server from NS2Stats.com , you can use your old key if you e.g. switch your hoster. Serverkeys can be easily found [[http://ns2stats.com/server/admin][here]] after login|
 |Tags|Tags which will be added to the stats for easier finding. Add Tags in this way: [ "tag1" , "tag2", ...] . You can also use the *sh_addtag* command ingame.|
 |Statusreport|If true the server will send a little status report to the *WebsiteStatusUrl*. It is used to determ which server are currently online|
 
