@@ -15,7 +15,7 @@ The default config looks something like this:
     "ServerKey": "",
     "ShowNumAwards": 4,
     "Competitive": false,
-    "LogChat": true,
+    "LogChat": false,
     "Awards": true,
     "Tags": [  ],
     "WebsiteUrl": "http://ns2stats.com",
