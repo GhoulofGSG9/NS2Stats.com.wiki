@@ -31,11 +31,18 @@ The default client config looks something like this:
 The file should be called "Killstreak.json" and should be placed in the directory defined as your client plugin config directory (default is config://shine/cl_plugins).
 
 ** Config Options
+
+*** Server Config:
 |Option|Description|
 |------+-----------|
 |SendSounds|If true, Quake sounds will be played for all clients with sounds enabled.|
 
-** Commands
+*** Client Config
+|Option|Description|
+|PlaySounds|If true, killstreak sounds are played at client.|
+|SoundVolume|Determs the volume in % of played sound, must be between 0 - 200 %.|
+
+** Client Commands
 |Command|Arguments|Description|
 |-------+------------+---------+-----------|
 |sh_disablesounds|N/A|turn on/off Sounds.|
