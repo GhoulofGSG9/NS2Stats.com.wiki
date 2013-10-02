@@ -37,7 +37,7 @@ The file should be called "Killstreak.json" and should be placed in the director
 |------+-----------|
 |SendSounds|If true, Quake sounds will be played for all clients with sounds enabled.|
 
-**** Client Config
+**** Client Config:
 |Option|Description|
 |PlaySounds|If true, killstreak sounds are played at client.|
 |SoundVolume|Determs the volume in % of played sound, must be between 0 - 200 %.|
