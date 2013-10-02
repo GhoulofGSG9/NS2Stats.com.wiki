@@ -46,3 +46,4 @@ The file should be called "Killstreak.json" and should be placed in the director
 |Command|Arguments|Description|
 |-------+------------+---------+-----------|
 |sh_disablesounds|N/A|turn on/off Sounds.|
+|sh_setsoundvolume|0-200|Sets a volume for the killstreak sounds.|
