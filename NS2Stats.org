@@ -39,7 +39,7 @@ The file should be called "Ns2Stats.json" and should be placed in the directory 
 |AwardMsgTime|How long in secounds should awards be shown.|
 |ServerKey|ID of server from NS2Stats.com , you can use your old key if you e.g. switch your hoster. Serverkeys can be easily found [[http://ns2stats.com/server/admin][here]] after login|
 |Tags|Tags which will be added to the stats for easier finding. Add Tags in this way: [ "tag1" , "tag2", ...] . You can also use the *sh_addtag* command ingame.|
-|Statusreport|If true the server will send a little status report to the *WebsiteStatusUrl*. It is used to determ which server are currently online|
+|Statusreport|If true the server will send live stats to ns2stats.com|
 
 ** Commands
 |Command|Chat Command|Arguments|Description|
