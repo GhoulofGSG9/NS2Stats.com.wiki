@@ -11,7 +11,12 @@ The default server config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "SendSounds": false
+    "StoppedMsg": "%s has been stopped by %s ",
+    "AlienColour": [ 255, 0, 0 ],
+    "MarineColour": [ 0, 0, 255 ],
+    "SendSounds": true,
+    "StoppedValue": 5,
+    "KillstreakMinValue": 3
   }
 #+END_EXAMPLE
 
@@ -36,6 +41,12 @@ The file should be called "Killstreak.json" and should be placed in the director
 |Option|Description|
 |------+-----------|
 |SendSounds|If true, Quake sounds will be played for all clients with sounds enabled.|
+|AlienColour|RGB value which is used for alien team (team 2) member killstreak messages.|
+|MarineColour|RGB value which is used for marine team (team 1) member killstreak messages.|
+|KillstreakMinValue| Any killstreak under this number will not be shown.|
+|StoppedValue|A player must have reached this number of a killstreak before a stopped message is displayed at his death.|
+|StoppedMsg|Message shown if a player get "stopped": first %s will be replaced by players name second %s by killers name|
+
 
 **** Client Config:
 |Option|Description|
