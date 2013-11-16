@@ -37,7 +37,7 @@ The default config looks something like this:
 
 The file should be called "eloteamrestriction.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
 
-The %s playeholders will be replayed by given plugin message values.
+The %s playeholders will be replaced by given plugin message values.
 
 ** Config Options
 |Option|Description|Message Values|
