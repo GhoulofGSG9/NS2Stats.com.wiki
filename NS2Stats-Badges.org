@@ -6,7 +6,7 @@ This little Plugin uses the Ns2Stats.com database to give players on your server
 If you want to add yourself custom badges you will need to activate the [[https://github.com/Person8880/Shine/wiki/Badges][Badge Plugin]] of Shine
 
 Here is a image how the result looks like:
-[[http://s17.postimg.org/4ud62t60b/4920_screenshots_2013_11_16_00001.jpg]]
+[[http://postimg.org/image/4ud62t60b/]]
 
 
 ** Default Config
