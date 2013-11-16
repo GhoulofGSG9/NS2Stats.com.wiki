@@ -39,4 +39,6 @@ All Settings are stored in the config/shine/plugins folder beside all other shin
 These are all the plugins that are shipped with NS2Stats.
 * [NS2Stats] (https://github.com/BrightPaul/NS2Stats.com/wiki/NS2Stats)
 * [Elo Team Restriction] (https://github.com/BrightPaul/NS2Stats.com/wiki/EloTeamRestriction) 
-* [Killstreak] (https://github.com/BrightPaul/NS2Stats.com/wiki/Killstreak) 
+* [Killstreak] (https://github.com/BrightPaul/NS2Stats.com/wiki/Killstreak)
+* [NS2Stats Badges] (https://github.com/BrightPaul/NS2Stats.com/wiki/NS2Stats-Badges)
+ 
