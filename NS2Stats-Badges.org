@@ -6,7 +6,7 @@ This Plugin need this [[http://steamcommunity.com/sharedfiles/filedetails/?id=19
 If you want to add yourself custom badges you will need to activate the [[https://github.com/Person8880/Shine/wiki/Badges][Badge Plugin]] of Shine
 
 Here is a image how the result looks like:
-[[http://cloud-2.steampowered.com/ugc/468667862257037231/45E1A9457906C2B48537C615E282EEB6A5E1CBB2/]]
+[[http://s17.postimg.org/avauzvsml/4920_screenshots_2013_11_16_00001.jpg]]
 
 
 ** Default Config
