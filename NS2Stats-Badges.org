@@ -25,4 +25,4 @@ The file should be called "ns2statsbadges.json" and should be placed in the dire
 |Option|Description|
 |------+-----------|
 |steambadges|Will enable the ns2 badges earned by collecting steam trading card sets|
-|flags|Will enable flags based on the players ip,players can change their flag manually at [[http://ns2stats.com/player/account][http://ns2stats.com/player/account]] .|
+|flags|Will enable flags based on the players ip, players can change their flag manually at [[http://ns2stats.com/player/account][http://ns2stats.com/player/account]] .|
