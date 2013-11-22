@@ -12,6 +12,7 @@ So currently there are 3 different Restriction Modes:
 ***** Mode 1: Check if players total K/D at NS2Stats.com fits to Min-/MaxK/D 
 ***** Mode 2: Mode 0 + Mode 1
 
+
 Players with access to *sh_ignoreelo* will be ignored by this plugin.
 
 ** Default Config
