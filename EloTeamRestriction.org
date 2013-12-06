@@ -1,5 +1,5 @@
 ** Overview
-This plugin should help you to set up a skill restriction for your server if needed. Atm it uses mainly [[http://ns2stats.com/][NS2Stats.com]] to get needed infos, i will add later the abillity to get Hive Stats instead.
+This plugin should help you to set up a skill restriction for your server if needed. Atm it uses mainly [[http://ns2stats.com/][NS2Stats.com]] to get needed infos.
 
 Info: ELO = a rating number for the players skill level based on his Points/min , W/L and K+A/D. By default
 every player start with a ELO of 1500 at NS2Stats.com
@@ -21,20 +21,22 @@ The default config looks something like this:
 #+BEGIN_EXAMPLE
 {
     "RestrictionMode": 0,
-    "MaxKD": 2,
-    "KickTime": 60,
-    "MaxElo": 3000,
-    "BlockNewPlayers": false,
-    "KickMessage": "You will be kicked in %s min",
     "MinPlayTime": 10,
+    "MaxElo": 2000,
     "KickBlockedPlayers": false,
-    "WaitMessage": "Getting your NS2 ELO now, please wait",
-    "MinElo": 0,
-    "TeamStats": true,
-    "InformMessage": "This Server is ElO restricted",
-    "showinform": true,
+    "MinElo": 1300,
     "MinKD": 0.5,
-    "BlockMessage": "You don't fit to the elo restrictions of this server. Your ELO: %s Server: Min %s , Max %s"
+    "MaxKD": 3,
+    "showinform": true,
+    "KickMessage": "You will be kicked in %s min",
+    "WebsiteUrl": "http://ns2stats.com",
+    "Kicktime": 60,
+    "HTTPRequestTimeout": 10,
+    "WaitMessage": "Getting your NS2 Elo rating now, please wait",
+    "InformMessage": "This Server is Elo rating restricted",
+    "TeamStats": true,
+    "BlockNewPlayers": false,
+    "BlockMessage": "You don't fit to the Elo rating limit on this server. Your ELO: %s Server: Min %s , Max %s"
   }
 #+END_EXAMPLE
 
@@ -45,6 +47,8 @@ The %s playeholders will be replaced by given plugin message values.
 ** Config Options
 |Option|Description|Message Values|
 |------+-----------|------|
+|WebsiteUrl|Url used for getting the datas (ns2stats.com).|  |
+|HTTPRequestTimeout|Max time in secounds the plugin wait for a answer of webserver, if we have a timeout we deal with players as he would be a new player.|  |
 |RestrictionMode|Which restriction mode from above should be used.|  |
 |TeamStats|If true plugin will use stats from each team for restriction check .Otherwise it will use players total stats|  |
 |MinELO|Lowest ELO with which a player pass the restriction check in given mode.| |
