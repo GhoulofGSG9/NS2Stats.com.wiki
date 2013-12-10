@@ -14,7 +14,7 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "steambadges": true,
+    "steambadges": false,
     "flags": true
   }
 #+END_EXAMPLE
