@@ -55,7 +55,7 @@ The %s playeholders will be replaced by given plugin message values.
 |MaxELO|Highest ELO with which a player pass the restriction check in given mode.| |
 |MinKD|Lowest K/D with which a player pass the restriction check in given mode.| |
 |MaxKD|Highest K/D with which a player pass the restriction check in given mode.| |
-|BlockNewPlayers|If true Players without NS2Stats.com Stats or not enought Playtime won't pass restriction check.| |
+|BlockNewPlayers|If true players without ns2stats.com stats or not enought playtime won't pass the restriction check.| |
 |MinPlayTime|Min Time a new Player has to be tracked by NS2Stats before he is valid for check if BlockNewPlayers is true| |
 |KickBlockedPlayers|If true Blocked Players will be kicked after given time. Timer resets if the try to join the other team once.| |
 |KickTime|Time in secound until a player is kicked if KickBlockedPlayers is true.| |
