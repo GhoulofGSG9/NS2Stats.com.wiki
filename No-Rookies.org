@@ -1,0 +1,49 @@
+** Overview
+This plugin offers you the ability to set a min playtime for players to do certain things.
+
+It uses the UWE Hive to determ the players total playtime and so there is no way to hide as rookie.
+
+At the moment it allows you to block that players can join any team or that players are able to enter the Command Chair.
+
+Players with access to *sh_ignorestatus* will be ignored by this plugin.
+
+** Default Config
+The default config looks something like this:
+
+#+BEGIN_EXAMPLE
+{
+    {
+    "MinPlaytime": 8,
+    "BlockCC": true,
+    "BlockTeams": true,
+    "Kick": true,
+    "Kicktime": 1,
+    "KickMessage": "You will be kicked in %s min",
+    "BlockMessage": "This Server is not rookie friendly"
+  }
+#+END_EXAMPLE
+
+The file should be called "eloteamrestriction.json" and should be placed in the directory defined as your plugin config directory (default is config://shine/plugins).
+
+The %s playeholders will be replaced by given plugin message values.
+
+** Config Options
+|Option|Description|Message Values|
+|------+-----------|------|
+|WebsiteUrl|Url used for getting the datas (ns2stats.com).|  |
+|HTTPRequestTimeout|Max time in secounds the plugin wait for a answer of webserver, if we have a timeout we deal with players as he would be a new player.|  |
+|RestrictionMode|Which restriction mode from above should be used.|  |
+|TeamStats|If true plugin will use stats from each team for restriction check .Otherwise it will use players total stats|  |
+|MinELO|Lowest ELO with which a player pass the restriction check in given mode.| |
+|MaxELO|Highest ELO with which a player pass the restriction check in given mode.| |
+|MinKD|Lowest K/D with which a player pass the restriction check in given mode.| |
+|MaxKD|Highest K/D with which a player pass the restriction check in given mode.| |
+|BlockNewPlayers|If true players without ns2stats.com stats or not enought playtime won't pass the restriction check.| |
+|MinPlayTime|Min Time a new Player has to be tracked by NS2Stats before he is valid for check if BlockNewPlayers is true| |
+|Kick|If true blocked Players will be kicked after given time. | |
+|KickTime|Time in secound until a player is kicked if KickBlockedPlayers is true.| |
+|showinform|If true,InformMessage is shown after player has connected| |
+|InformMessage|Message which is shown when player connects| |
+|KickMessage|Message which is shown before a player is kicked| Timeleft until kick |
+
+
