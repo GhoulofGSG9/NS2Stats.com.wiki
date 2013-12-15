@@ -36,8 +36,6 @@ The %s playeholders will be replaced by given plugin message values.
 |MinPlayTime|Min playtime in hours a player has to have at UWE Hive to pass the plugins check| |
 |Kick|If true blocked Players will be kicked after given time. | |
 |KickTime|Time in secound until a player is kicked if KickBlockedPlayers is true.| |
-|showinform|If true,InformMessage is shown after player has connected| |
-|InformMessage|Message which is shown when player connects| |
 |KickMessage|Message which is shown before a player is kicked| Timeleft until kick |
 
 
