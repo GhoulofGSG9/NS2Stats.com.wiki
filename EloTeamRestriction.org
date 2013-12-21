@@ -22,7 +22,7 @@ The default config looks something like this:
 {
     "RestrictionMode": 0,
     "MinPlayTime": 0,
-    "MinPlayTime": 99999,
+    "MaxPlayTime": 99999,
     "MaxElo": 2000,
     "KickBlockedPlayers": false,
     "MinElo": 1300,
