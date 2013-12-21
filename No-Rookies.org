@@ -12,13 +12,14 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    {
     "MinPlaytime": 8,
+    "Kick": true,
+    "KickMessage": "You will be kicked in %s min",
     "BlockCC": true,
     "BlockTeams": true,
-    "Kick": true,
-    "Kicktime": 60,
-    "KickMessage": "You will be kicked in %s min",
+    "DisableAfterRoundtime": 0,
+    "Kicktime": 1,
+    "MinPlayer": 0,
     "BlockMessage": "This Server is not rookie friendly"
   }
 #+END_EXAMPLE
@@ -33,6 +34,8 @@ The %s playeholders will be replaced by given plugin message values.
 |BlockCC|If true, the plugin will block access to command chair for player who doesn't fit to the min playtime|  |
 |BlockTeams|If true, the plugin will block access to teams for player who doesn't fit to the min playtime|  |
 |BlockMessage|Message which will send to player who fail the playtime check|  |
+|MinPlayers|Until not more than the MinPlayers are at the server no rookies will stay disabled|  |
+|DisableAfterRoundtime|After this amount of minutes after a roundstart, they plugin will disable itself until roundend, 0 will disable this function.|  |
 |MinPlayTime|Min playtime in hours a player has to have at UWE Hive to pass the plugins check| |
 |Kick|If true blocked Players will be kicked after given time. | |
 |KickTime|Time in secounds until a player is kicked if KickBlockedPlayers is true.| |
