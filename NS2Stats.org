@@ -11,7 +11,6 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "Statsonline": true,
     "AwardMsgColour": [ 255, 215, 0 ],
     "Statusreport": true,
     "Tags": [  ],
@@ -32,7 +31,6 @@ The file should be called "Ns2Stats.json" and should be placed in the directory 
 ** Config Options
 |Option|Description|
 |------+-----------|
-|Statsonline|If true, then the log will be send to the given url.|
 |WebsiteUrl|Url of the NS2Stat server change this if you want to use your own server.|
 |LogChat|If true, the chat will also be added to the log and can be seen with the stats.|
 |SendMapData|Only set this true if the minimap is not shown in round log. Will send needed info to ns2stats Servers with mapload.|
