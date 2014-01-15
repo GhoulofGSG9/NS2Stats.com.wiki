@@ -1,7 +1,7 @@
 ** Overview
 This plugin should help you to set up a skill restriction for your server if needed. Atm it uses mainly [[http://ns2stats.com/][NS2Stats.com]] to get needed infos.
 
-Info: ELO = a rating number for the players skill level based on his Points/min , W/L and K+A/D. By default
+Info: ELO = a rating number for the players skill level. By default
 every player start with a ELO of 1500 at NS2Stats.com
 
 Restriction Checks are done when a player joins a team. If Check fails the player  can't enter the choosen team and sees the Blockmassege.
