@@ -1,7 +1,7 @@
 ** Overview
 This plugin offers you the ability to set a min playtime for players to do certain things.
 
-It uses the UWE Hive to determ the players total playtime and so there is no way to hide as rookie.
+It uses the UWE Hive and Ns2Stats.com to determ the players total playtime and so there is no way to hide as rookie.
 
 At the moment it allows you to block that players can join any team or that players are able to enter the Command Chair.
 
