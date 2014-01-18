@@ -46,7 +46,7 @@ The %s playeholders will be replaced by given plugin message values.
 |MinPlayers|Until not more than the MinPlayers are at the server no rookies will stay disabled|  |
 |DisableAfterRoundtime|After this amount of minutes after a roundstart, they plugin will disable itself until roundend, 0 will disable this function.|  |
 |MinPlayTime|Min playtime in hours a player has to have at UWE Hive to pass the plugins check| |
-|Kick|If true blocked Players will be kicked after given time. | |
+|Kick|If true blocked players will be kicked after given time. | |
 |KickTime|Time in secounds until a player is kicked if KickBlockedPlayers is true.| |
 |KickMessage|Message which is shown before a player is kicked| time left until kick |
 |Ns2StatsUrl|Url the plugin will fetch from the ns2statsdata| |
