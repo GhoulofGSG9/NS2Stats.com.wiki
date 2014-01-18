@@ -48,7 +48,7 @@ The %s playeholders will be replaced by given plugin message values.
 |MinPlayTime|Min playtime in hours a player has to have at UWE Hive to pass the plugins check| |
 |Kick|If true blocked Players will be kicked after given time. | |
 |KickTime|Time in secounds until a player is kicked if KickBlockedPlayers is true.| |
-|KickMessage|Message which is shown before a player is kicked| Timeleft until kick |
+|KickMessage|Message which is shown before a player is kicked| time left until kick |
 |Ns2StatsUrl|Url the plugin will fetch from the ns2statsdata| |
 |HTTPMaxWaitTime|Max time in secounds we will wait for a answer from ns2stats and hive| |
 |WaitMessage|Msg shown to users we haven't got the data from yet and still waiting for answers.| |
