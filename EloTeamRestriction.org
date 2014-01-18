@@ -28,6 +28,7 @@ The default config looks something like this:
     "MinElo": 1300,
     "MinKD": 0.5,
     "MaxKD": 3,
+    "AllowSpectating": true,
     "showinform": true,
     "KickMessage": "You will be kicked in %s min",
     "WebsiteUrl": "http://ns2stats.com",
