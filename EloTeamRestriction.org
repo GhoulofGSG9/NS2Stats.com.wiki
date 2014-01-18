@@ -61,6 +61,7 @@ The %s playeholders will be replaced by given plugin message values.
 |MaxPlayTime|Max time in minutes a new Player has to be tracked by NS2Stats to pass the check| |
 |KickBlockedPlayers|If true Blocked Players will be kicked after given time. Timer resets if the try to join the other team once.| |
 |KickTime|Time in secound until a player is kicked if KickBlockedPlayers is true.| |
+|AllowSpectating|If true, the plugin will not check elo at access to the spectator team|  |
 |showinform|If true,InformMessage is shown after player has connected| |
 |InformMessage|Message which is shown when player connects| |
 |KickMessage|Message which is shown before a player is kicked| Timeleft until kick |
