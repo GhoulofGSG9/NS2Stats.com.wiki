@@ -24,7 +24,7 @@ The default config looks something like this:
     "MinPlaytime": 8,
     "BlockTeams": true,
     "DisableAfterRoundtime": 0,
-    "WaitMessage": "Please wait, we still didn't receive your datas.",
+    "WaitMessage": "Please wait while your player data is retrieved.",
     "HTTPMaxWaitTime": 20,
     "Ns2StatsUrl": "http://ns2stats.com"
   }
