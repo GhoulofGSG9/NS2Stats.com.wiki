@@ -12,15 +12,21 @@ The default config looks something like this:
 
 #+BEGIN_EXAMPLE
 {
-    "MinPlaytime": 8,
+    "MinPlayer": 0,
+    "AllowSpectating": false,
+    "InformMessage": "This server is not rookie friendly",
     "Kick": true,
+    "Kicktime": 60,
     "KickMessage": "You will be kicked in %s min",
     "BlockCC": true,
+    "BlockMessage": "This Server is not rookie friendly",
+    "InformAtConnect": true,
+    "MinPlaytime": 8,
     "BlockTeams": true,
     "DisableAfterRoundtime": 0,
-    "Kicktime": 1,
-    "MinPlayer": 0,
-    "BlockMessage": "This Server is not rookie friendly"
+    "WaitMessage": "Please wait, we still didn't receive your datas.",
+    "HTTPMaxWaitTime": 20,
+    "Ns2StatsUrl": "http://ns2stats.com"
   }
 #+END_EXAMPLE
 
@@ -33,6 +39,9 @@ The %s playeholders will be replaced by given plugin message values.
 |------+-----------|------|
 |BlockCC|If true, the plugin will block access to command chair for player who doesn't fit to the min playtime|  |
 |BlockTeams|If true, the plugin will block access to teams for player who doesn't fit to the min playtime|  |
+|AllowSpectating|If true, the plugin will not block access to the spectator team|  |
+|InformAtConnect|If true the InformMessage is shown to rookies after they connect| |
+|InformMessage|Message which is shown to rookies at connect if InformAtConnect is true| |
 |BlockMessage|Message which will send to player who fail the playtime check|  |
 |MinPlayers|Until not more than the MinPlayers are at the server no rookies will stay disabled|  |
 |DisableAfterRoundtime|After this amount of minutes after a roundstart, they plugin will disable itself until roundend, 0 will disable this function.|  |
@@ -40,5 +49,7 @@ The %s playeholders will be replaced by given plugin message values.
 |Kick|If true blocked Players will be kicked after given time. | |
 |KickTime|Time in secounds until a player is kicked if KickBlockedPlayers is true.| |
 |KickMessage|Message which is shown before a player is kicked| Timeleft until kick |
-
+|Ns2StatsUrl|Url the plugin will fetch from the ns2statsdata| |
+|HTTPMaxWaitTime|Max time in secounds we will wait for a answer from ns2stats and hive| |
+|WaitMessage|Msg shown to users we haven't got the data from yet and still waiting for answers.| |
 
