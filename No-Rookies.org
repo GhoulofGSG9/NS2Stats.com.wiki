@@ -22,7 +22,9 @@ The default config looks something like this:
     "BlockMessage": "This Server is not rookie friendly",
     "InformAtConnect": true,
     "MinPlaytime": 8,
+    "UseSteamTime": true,
     "BlockTeams": true,
+    "ShowSwitchAtBlock": false,
     "DisableAfterRoundtime": 0,
     "WaitMessage": "Please wait while your player data is retrieved.",
     "HTTPMaxWaitTime": 20,
@@ -39,6 +41,7 @@ The %s playeholders will be replaced by given plugin message values.
 |------+-----------|------|
 |BlockCC|If true, the plugin will block access to command chair for player who doesn't fit to the min playtime|  |
 |BlockTeams|If true, the plugin will block access to teams for player who doesn't fit to the min playtime|  |
+|ShowSwitchAtBlock|If true, the plugin will show the switchmenu of the [[https://github.com/Person8880/Shine/wiki/Server-switch][Server Switch Plugin]] if a player gets blocked|  |
 |AllowSpectating|If true, the plugin will not block access to the spectator team|  |
 |InformAtConnect|If true the InformMessage is shown to rookies after they connect| |
 |InformMessage|Message which is shown to rookies at connect if InformAtConnect is true| |
@@ -46,6 +49,7 @@ The %s playeholders will be replaced by given plugin message values.
 |MinPlayers|Until not more than the MinPlayers are at the server no rookies will stay disabled|  |
 |DisableAfterRoundtime|After this amount of minutes after a roundstart, they plugin will disable itself until roundend, 0 will disable this function.|  |
 |MinPlayTime|Min playtime in hours a player has to have at UWE Hive to pass the plugins check| |
+|UseSteamTime|If true, they plugin will try to fetch the playtime directly from steam and use it if accessable (Steam profile of use has to be public for that)| |
 |Kick|If true blocked players will be kicked after given time. | |
 |KickTime|Time in secounds until a player is kicked if KickBlockedPlayers is true.| |
 |KickMessage|Message which is shown before a player is kicked| time left until kick |
