@@ -35,7 +35,7 @@ The file should be called "Ns2Stats.json" and should be placed in the directory 
 |LogChat|If true, the chat will also be added to the log and can be seen with the stats.|
 |SendMapData|Only set this true if the minimap is not shown in round log. Will send needed info to ns2stats Servers with mapload.|
 |Awards|If true, then awards will be shown at the end of the round|
-|ShowNumAwards|Determs how many awards should be shown (at the moment max is 9).|
+|ShowNumAwards|Determs how many awards should be shown (at the moment max is 8).|
 |AwardMsgTime|How long in secounds should awards be shown.|
 |AwardMsgColour|RGB code which will be used for the award message.|
 |Competitive|If true the server will marked as competitive at ns2stats.com|
