@@ -21,6 +21,8 @@ The default config looks something like this:
 #+BEGIN_EXAMPLE
 {
     "RestrictionMode": 0,
+    "UseSteamTime": false,
+    "ForceSteamTime": false,
     "MinPlayTime": 0,
     "MaxPlayTime": 99999,
     "MaxElo": 2000,
@@ -29,7 +31,7 @@ The default config looks something like this:
     "MinKD": 0.5,
     "MaxKD": 3,
     "AllowSpectating": true,
-    "showinform": true,
+    "ShowInform": true,
     "KickMessage": "You will be kicked in %s min",
     "WebsiteUrl": "http://ns2stats.com",
     "Kicktime": 60,
@@ -58,6 +60,8 @@ The %s playeholders will be replaced by given plugin message values.
 |MinKD|Lowest K/D with which a player pass the restriction check in given mode.| |
 |MaxKD|Highest K/D with which a player pass the restriction check in given mode.| |
 |BlockNewPlayers|If true players without ns2stats.com stats or not enought playtime won't pass the restriction check.| |
+|UseSteamTime| If set true the plugin wikll try to get and use players playtime from steam ( the players profil has to be public for this to work ) .| |
+|ForceSteamTime| If set true the plugin will only use the playtime it got from steam and all players without a public steam profile will have a playtime of 0 hours.| |
 |MinPlayTime|Min time in minutes a new Player has to be tracked by NS2Stats to pass the check| |
 |MaxPlayTime|Max time in minutes a new Player has to be tracked by NS2Stats to pass the check| |
 |KickBlockedPlayers|If true Blocked Players will be kicked after given time. Timer resets if the try to join the other team once.| |
