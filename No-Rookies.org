@@ -26,9 +26,7 @@ The default config looks something like this:
     "BlockTeams": true,
     "ShowSwitchAtBlock": false,
     "DisableAfterRoundtime": 0,
-    "WaitMessage": "Please wait while your player data is retrieved.",
-    "HTTPMaxWaitTime": 20,
-    "Ns2StatsUrl": "http://ns2stats.com"
+    "WaitMessage": "Please wait while your player data is retrieved."
   }
 #+END_EXAMPLE
 
@@ -53,7 +51,5 @@ The %s playeholders will be replaced by given plugin message values.
 |Kick|If true blocked players will be kicked after given time. | |
 |KickTime|Time in secounds until a player is kicked if KickBlockedPlayers is true.| |
 |KickMessage|Message which is shown before a player is kicked| time left until kick |
-|Ns2StatsUrl|Url the plugin will fetch from the ns2statsdata| |
-|HTTPMaxWaitTime|Max time in secounds we will wait for a answer from ns2stats and hive| |
 |WaitMessage|Msg shown to users we haven't got the data from yet and still waiting for answers.| |
 
