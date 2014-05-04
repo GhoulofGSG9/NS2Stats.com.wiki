@@ -57,7 +57,7 @@ The %s playeholders will be replaced by given plugin message values.
 |MaxKD|Highest K/D with which a player pass the restriction check in given mode.| |
 |BlockNewPlayers|If true players without ns2stats.com stats or not enought playtime won't pass the restriction check.| |
 |UseSteamTime| If set true the plugin wikll try to get and use players playtime from steam ( the players profil has to be public for this to work ) .| |
-|ForceSteamTime| If set true the plugin will only use the playtime it got from steam and all players without a public steam profile will have a playtime of 0 hours.| |
+|ForceSteamTime| If set true the plugin will only use the playtime it got from steam and all players without a public steam profile will have a playtime of 0 hours. If steam should be down all player will pass the playtime check.| |
 |MinPlayTime|Min time in minutes a new Player has to be tracked by NS2Stats to pass the check| |
 |MaxPlayTime|Max time in minutes a new Player has to be tracked by NS2Stats to pass the check| |
 |KickBlockedPlayers|If true Blocked Players will be kicked after given time. Timer resets if the try to join the other team once.| |
