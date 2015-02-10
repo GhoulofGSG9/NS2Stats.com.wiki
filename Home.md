@@ -42,4 +42,4 @@ These are all the plugins that are shipped with NS2Stats.
 * [Killstreak] (https://github.com/BrightPaul/NS2Stats.com/wiki/Killstreak)
 * [NS2Stats Badges] (https://github.com/BrightPaul/NS2Stats.com/wiki/NS2Stats-Badges)
 * [No Rookies] (https://github.com/BrightPaul/NS2Stats.com/wiki/No-Rookies)
- 
+* [RookieOnly] (https://github.com/GhoulofGSG9/NS2Stats.com/wiki/RookieOnly)
